@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LOVE HATE — HANRORO Digital Single</title>
+  <meta name="description" content="HANRORO Digital Single LOVE HATE — GAME OVER ?, 1111">
+
+  <!-- 웹폰트: 본문(Noto Sans KR), 영문 메뉴(Source Sans 3) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500&family=Source+Sans+3:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-view="home">
+
+<!-- 숫자 "1" 모양 (1111 화면의 큰 숫자에 재사용) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="glyph-1" viewBox="0 0 529 2141" preserveAspectRatio="none"><path d="M275 0 L254 56 L229 102 L197 145 L168 175 L124 211 L87 235 L38 258 L0 269 L0 609 L22 608 L50 602 L80 591 L109 576 L148 548 L169 527 L192 495 L195 494 L195 2140 L528 2140 L528 0Z"/></symbol>
+</svg>
+
+<!-- =========================================================
+     스테이지: PC에서는 원본 디자인(2576×1449) 비율로 고정,
+     모바일에서는 세로로 흐르는 레이아웃으로 바뀝니다.
+     ========================================================= -->
+<div class="stage" id="stage">
+
+  <!-- ---------- 공통 헤더 ---------- -->
+  <header class="site-header">
+    <a class="logo" href="#/" title="HOME">
+      <img class="logo__text" src="assets/images/logo-text.png" alt="LOVE HATE">
+      <img class="logo__symbol" src="assets/images/logo-symbol.png" alt="">
+    </a>
+
+    <nav class="gnb" aria-label="트랙">
+      <a class="gnb__link" href="#/game-over" data-route-group="game-over">GAME OVER ?</a>
+      <a class="gnb__link" href="#/1111" data-route-group="1111">1111</a>
+    </nav>
+
+    <!-- 모바일 메뉴 버튼 (아이콘은 CSS 선으로 그림) -->
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="메뉴 열기">
+      <span class="menu-btn__bar"></span>
+      <span class="menu-btn__bar"></span>
+    </button>
+  </header>
+
+  <!-- ---------- 모바일 메뉴 ---------- -->
+  <nav class="mobile-menu" id="mobile-menu" aria-label="전체 메뉴" hidden>
+    <ul>
+      <li><a href="#/">HOME</a></li>
+      <li><a href="#/game-over">GAME OVER ?</a></li>
+      <li class="mobile-menu__sub"><a href="#/game-over/lyrics">LYRICS</a></li>
+      <li><a href="#/1111">1111</a></li>
+      <li class="mobile-menu__sub"><a href="#/1111/lyrics">LYRICS</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- =====================================================
+         01. HOME (앨범 소개)
+         ===================================================== -->
+    <section class="view view--home" id="view-home" data-route="/" aria-label="LOVE HATE 소개">
+      <!-- 교체용 이미지: assets/images/home-portrait.jpg (2400×1350 권장) -->
+      <img class="view__bg" src="assets/images/home-portrait.jpg" alt="파란 배경 앞에서 뒤를 돌아보며 웃는 HANRORO">
+
+      <div class="home__intro text-block">
+        <p>사랑은 죽 사랑일 수 없고, 미움은 죽 미움일 수 없습니다.</p>
+        <p>우리는 미워하고 미움 받다 사랑하고 사랑 받는 공간.</p>
+        <p><mark>이 헛구역질 나는 세계 속에서 어떻게든 '나'를 알아가려 합니다.</mark></p>
+        <p>이번 생을 살아가는 한 '애증'에서</p>
+        <p>절대 도망칠 수 없는 '나'의 고독한 싸움이 시작됩니다.</p>
+      </div>
+
+      <dl class="home__meta">
+        <div><dt class="sr-only">아티스트</dt><dd>HANRORO</dd></div>
+        <div><dt class="sr-only">발매 형태</dt><dd>Digital Single</dd></div>
+        <div><dt class="sr-only">발매일</dt><dd><time datetime="2026-04-02">2026. 04. 02.</time></dd></div>
+      </dl>
+    </section>
+
+    <!-- =====================================================
+         02. GAME OVER ? (타이틀곡)
+         ===================================================== -->
+    <section class="view view--gameover" id="view-gameover" data-route="/game-over" aria-labelledby="go-title">
+      <!-- 교체용 이미지: assets/images/hero-gameover.jpg -->
+      <img class="view__bg" src="assets/images/hero-gameover.jpg" alt="붉은 타일 벽 앞에 앉아 있는 HANRORO">
+
+      <p class="view__label">TITLE</p>
+
+      <h1 class="go-hero-title" id="go-title">
+        <span class="sr-only">GAME OVER ?</span>
+        <img class="go-hero-title__game" src="assets/images/gameover-hero-game.png" alt="" aria-hidden="true">
+        <img class="go-hero-title__over" src="assets/images/gameover-hero-over.png" alt="" aria-hidden="true">
+      </h1>
+
+      <div class="view__intro text-block">
+        <p>한 번뿐인 목숨을 사냥에 투자하고 싶지는 않네요.</p>
+        <p>그렇다고 사랑을 외치는 내가 쉽게 사냥을 당하려나요?</p>
+        <p><mark>그냥 우리 내일도 무사히 만나요.</mark></p>
+      </div>
+
+      <nav class="view__nav" aria-label="GAME OVER ? 메뉴">
+        <a href="#/">HOME</a>
+        <a href="#/game-over/lyrics">LYRICS</a>
+      </nav>
+    </section>
+
+    <!-- GAME OVER ? 가사 -->
+    <section class="view view--gameover-lyrics" id="view-gameover-lyrics" data-route="/game-over/lyrics" aria-labelledby="go-lyrics-title">
+      <h2 class="go-stacked-title" id="go-lyrics-title">
+        <span class="sr-only">GAME OVER ? 가사</span>
+        <img class="go-stacked-title__img" src="assets/images/gameover-stacked.png" alt="" aria-hidden="true">
+      </h2>
+
+      <!-- 가사는 아래 lyrics-source 블록에서 수정합니다 -->
+      <div class="lyrics lyrics--boxed" data-lyrics-target="lyrics-gameover"></div>
+
+      <nav class="view__nav" aria-label="GAME OVER ? 가사 메뉴">
+        <a href="#/">HOME</a>
+        <a href="#/game-over" aria-label="GAME OVER ? 곡 화면으로 돌아가기">LYRICS</a>
+      </nav>
+    </section>
+
+    <!-- =====================================================
+         03. 1111 (수록곡 02)
+         ===================================================== -->
+    <section class="view view--1111" id="view-1111" data-route="/1111" aria-labelledby="t1111-title">
+      <!-- 교체용 이미지: assets/images/hero-1111.jpg -->
+      <img class="view__bg" src="assets/images/hero-1111.jpg" alt="빛줄기 속에서 몸을 숙인 HANRORO의 실루엣">
+
+      <p class="view__label">02</p>
+
+      <h1 class="big-1111 big-1111--hero" id="t1111-title">
+        <span class="sr-only">1111</span>
+        <svg class="num" viewBox="0 0 529 2141" preserveAspectRatio="none" aria-hidden="true" focusable="false"><use href="#glyph-1"/></svg>
+        <svg class="num" viewBox="0 0 529 2141" preserveAspectRatio="none" aria-hidden="true" focusable="false"><use href="#glyph-1"/></svg>
+        <svg class="num" viewBox="0 0 529 2141" preserveAspectRatio="none" aria-hidden="true" focusable="false"><use href="#glyph-1"/></svg>
+        <svg class="num" viewBox="0 0 529 2141" preserveAspectRatio="none" aria-hidden="true" focusable="false"><use href="#glyph-1"/></svg>
+      </h1>
+
+      <div class="view__intro text-block">
+        <p><mark>탄생 이후 받아온 모든 사랑과 증오의 반복을 담아냅니다.</mark></p>
+        <p>기억하세요. 숲은 언제든 늪이 될 수 있고,</p>
+        <p>늪은 언제든 숲이 될 수 있다는 사실의 슬픔을.</p>
+      </div>
+
+      <nav class="view__nav" aria-label="1111 메뉴">
+        <a href="#/">HOME</a>
+        <a href="#/1111/lyrics">LYRICS</a>
+      </nav>
+    </section>
+
+    <!-- 1111 가사 -->
+    <section class="view view--1111-lyrics" id="view-1111-lyrics" data-route="/1111/lyrics" aria-labelledby="l1111-title">
+      <p class="view__label">02</p>
+      <h2 class="sr-only" id="l1111-title">1111 가사</h2>
+
+      <div class="big-1111 big-1111--faint" aria-hidden="true">
+        <svg class="num" viewBox="0 0 529 2141" preserveAspectRatio="none" aria-hidden="true" focusable="false"><use href="#glyph-1"/></svg>
+        <svg class="num" viewBox="0 0 529 2141" preserveAspectRatio="none" aria-hidden="true" focusable="false"><use href="#glyph-1"/></svg>
+        <svg class="num" viewBox="0 0 529 2141" preserveAspectRatio="none" aria-hidden="true" focusable="false"><use href="#glyph-1"/></svg>
+        <svg class="num" viewBox="0 0 529 2141" preserveAspectRatio="none" aria-hidden="true" focusable="false"><use href="#glyph-1"/></svg>
+      </div>
+
+      <div class="lyrics lyrics--plain" data-lyrics-target="lyrics-1111"></div>
+
+      <div class="view__intro text-block">
+        <p><mark>탄생 이후 받아온 모든 사랑과 증오의 반복을 담아냅니다.</mark></p>
+        <p>기억하세요. 숲은 언제든 늪이 될 수 있고,</p>
+        <p>늪은 언제든 숲이 될 수 있다는 사실의 슬픔을.</p>
+      </div>
+
+      <nav class="view__nav" aria-label="1111 가사 메뉴">
+        <a href="#/">HOME</a>
+        <a href="#/1111" aria-label="1111 곡 화면으로 돌아가기">LYRICS</a>
+      </nav>
+    </section>
+
+  </main>
+</div>
+
+<!-- =========================================================
+     가사 입력란
+     - 한 줄 = 가사 한 줄
+     - 빈 줄 = 연(문단) 구분
+     - "---" 한 줄 = 다음 칸(열)으로 넘김  (PC에서 4칸)
+     아래 "가사 …" 자리에 디자인 시안의 가사를 그대로 붙여 넣으세요.
+     ========================================================= -->
+<script type="text/plain" id="lyrics-gameover">
+가사 1-1
+가사 1-2
+
+가사 2-1
+가사 2-2
+
+가사 3-1
+가사 3-2
+가사 3-3
+가사 3-4
+
+가사 4-1
+가사 4-2
+가사 4-3
+가사 4-4
+---
+가사 5-1
+가사 5-2
+가사 5-3
+가사 5-4
+가사 5-5
+
+가사 6-1
+가사 6-2
+가사 6-3
+가사 6-4
+가사 6-5
+
+가사 7-1
+가사 7-2
+---
+가사 8-1
+가사 8-2
+
+가사 9-1
+가사 9-2
+
+가사 10-1
+가사 10-2
+
+가사 11-1
+
+가사 12-1
+
+가사 13-1
+---
+가사 14-1
+가사 14-2
+
+가사 15-1
+가사 15-2
+
+가사 16-1
+</script>
+
+<script type="text/plain" id="lyrics-1111">
+가사 1-1
+가사 1-2
+가사 1-3
+가사 1-4
+
+가사 2-1
+가사 2-2
+가사 2-3
+가사 2-4
+
+가사 3-1
+가사 3-2
+가사 3-3
+가사 3-4
+---
+가사 4-1
+가사 4-2
+가사 4-3
+가사 4-4
+
+가사 5-1
+가사 5-2
+가사 5-3
+가사 5-4
+
+가사 6-1
+가사 6-2
+가사 6-3
+가사 6-4
+---
+가사 7-1
+가사 7-2
+가사 7-3
+가사 7-4
+
+가사 8-1
+가사 8-2
+가사 8-3
+가사 8-4
+---
+가사 9-1
+가사 9-2
+가사 9-3
+가사 9-4
+
+가사 10-1
+가사 10-2
+가사 10-3
+가사 10-4
+
+가사 11-1
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
