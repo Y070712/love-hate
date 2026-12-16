@@ -132,7 +132,7 @@ mark {
   .view__nav a:last-child  { left: calc(var(--px) * 2197); }
 
   /* ----- HOME ----- */
-  .home__intro { position: absolute; left: calc(var(--px) * 1679); top: calc(var(--px) * 637); color: var(--c-black); }
+  .home__intro { position: absolute; left: calc(var(--px) * 1679); top: calc(var(--px) * 637); color: var(--c-white); }
   .home__meta { color: var(--c-white); font: 400 calc(var(--px) * 32.7)/1 var(--f-en); }
   .home__meta > div { position: absolute; top: calc(var(--px) * 1316.6); }
   .home__meta > div:nth-child(1) { left: calc(var(--px) * 134); }
@@ -287,7 +287,7 @@ mark {
   .view--home { padding-top: 0; }
   /* 사진 위쪽의 흰 띠(PC 헤더 배경)가 보이지 않도록 위로 올려 배치 */
   .view--home .view__bg { top: -18%; height: 118%; object-position: 44% 0; }
-  .home__intro { margin-top: auto; padding: 14px 16px; background: rgba(255,255,255,.72); color: var(--c-black); }
+  .home__intro { margin-top: auto; padding: 14px 16px; background: rgba(0,0,0,.35); color: var(--c-white); }
   .home__meta { display: flex; justify-content: space-between; gap: 12px; margin-top: 22px; color: var(--c-white); font: 400 15px/1.2 var(--f-en); }
 
   /* GAME OVER ? 히어로 */
